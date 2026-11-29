@@ -441,11 +441,6 @@ void Reset_Handler(void)
 /**/
 #endif
 
-    // ITCMCR EN/RMW/RETEN enabled to access ITCM
-    __UNALIGNED_UINT32_WRITE(((void const *)0xE000EF90), 0x2F);
-    // DTCMCR EN/RMW/RETEN enabled to access DTCM
-    __UNALIGNED_UINT32_WRITE(((void const *)0xE000EF94), 0x2F);
-
     /* Enable FPU if present */
     FpuEnable();
 

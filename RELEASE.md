@@ -1,6 +1,8 @@
 # ModusToolbox CAT1 BSP Template Library Release Notes
 
 ### What Changed?
+#### v1.14.0
+* Update PSOC C3 BSP generation value to handle assets list in the library manager
 #### v1.13.1
 * Fixed TRAVEO&trade; T2G Body Entry template dependencies to use the device-specific HAL-next packages for CYT2B7 and CYT2BL devices.
 #### v1.13.0

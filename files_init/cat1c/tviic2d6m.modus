@@ -18,7 +18,7 @@
                     <Parameters>
                         <Param id="dbgMode" value="SWD"/>
                         <Param id="traceModeParallel" value="0"/>
-                        <Param id="traceModeSerial" value="true"/>
+                        <Param id="traceModeSerial" value="false"/>
                     </Parameters>
                 </Personality>
                 <Personality template="pin" version="3.0">
@@ -497,20 +497,12 @@
             </BlockConfig>
             <Netlist>
                 <Net>
-                    <Port name="cpuss[0].dap[0].clock_trace_in[0]"/>
-                    <Port name="peri[0].group[0].div_8[2].clk[0]"/>
-                </Net>
-                <Net>
                     <Port name="cpuss[0].dap[0].swj_swclk_tclk[0]"/>
                     <Port name="ioss[0].port[3].pin[0].digital_in[0]"/>
                 </Net>
                 <Net>
                     <Port name="cpuss[0].dap[0].swj_swdio_tms[0]"/>
                     <Port name="ioss[0].port[3].pin[2].digital_inout[0]"/>
-                </Net>
-                <Net>
-                    <Port name="cpuss[0].dap[0].swj_swo_tdo[0]"/>
-                    <Port name="ioss[0].port[2].pin[6].digital_out[0]"/>
                 </Net>
             </Netlist>
         </Device>
